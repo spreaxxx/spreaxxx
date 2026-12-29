@@ -1,7 +1,3 @@
-# 💫 About Me:
-I’m Spreax, a passionate enthusiast who loves programming and deeply understanding how things work, constantly exploring new technologies and languages.<br>Currently working on a few private projects, always pushing myself to grow and refine my skills.<br>Somewhere out there, the next big challenge is already looking for me.
-
-
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/NJbqsgVM2B) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/spreaxxx) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/spreaxxx) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@spreaxxx) 
 
